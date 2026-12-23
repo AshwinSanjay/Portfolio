@@ -411,7 +411,7 @@ export const AboutSection = ({ about, settings }) => {
                       className="w-full h-full object-cover object-top filter contrast-[1.04] group-hover:scale-[1.03] transition-transform duration-500"
                       onError={(e) => {
                         e.target.onerror = null;
-                        e.target.src = '/assets/ashwin-portrait-crimson.jpg';
+                        e.target.src = resolveMediaUrl('/assets/ashwin-portrait-crimson.jpg');
                       }}
                     />
 

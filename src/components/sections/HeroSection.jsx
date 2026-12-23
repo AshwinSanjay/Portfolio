@@ -449,7 +449,7 @@ export const HeroSection = ({ settings }) => {
                 }}
                 onError={(e) => {
                   e.target.onerror = null;
-                  e.target.src = '/assets/ashwin-portrait-crimson.jpg';
+                  e.target.src = resolveMediaUrl('/assets/ashwin-portrait-crimson.jpg');
                 }}
               />
             </div>

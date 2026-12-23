@@ -16,6 +16,7 @@ import { Github, Linkedin } from '../ui/SocialIcons';
 import { useMagnetic } from '../../animations/useMagnetic';
 import { useMotionPreference } from '../../context/MotionContext';
 import { useSectionReveal, createStaggerReveal } from '../../animations/useSectionReveal';
+import { resolveMediaUrl } from '../../services/api';
 
 const SERVICE_OPTIONS = [
   'Custom Web App (MERN)',
@@ -68,7 +69,7 @@ export const ContactSection = ({
   const email = socials.email || 'ashwinsanjaym22@gmail.com';
   const phone = settings?.phone || '+91 9342011411';
   const location = settings?.location || 'Chennai, India';
-  const cvUrl = settings?.cvUrl || '/assets/Ashwin_Sanjay_Resume.pdf';
+  const cvUrl = resolveMediaUrl(settings?.cvUrl || '/assets/Ashwin_Sanjay_Resume.pdf');
 
   useSectionReveal(sectionRef, motionEnabled, () => {
     createStaggerReveal(headerRef.current, {

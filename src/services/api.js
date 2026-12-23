@@ -15,6 +15,10 @@ export const resolveMediaUrl = (url) => {
   if (trimmed.startsWith('/uploads/') && BACKEND_ORIGIN) {
     return `${BACKEND_ORIGIN}${trimmed}`;
   }
+  const base = import.meta.env.BASE_URL || '/';
+  if (trimmed.startsWith('/') && base !== '/' && !trimmed.startsWith(base)) {
+    return `${base.replace(/\/$/, '')}${trimmed}`;
+  }
   return trimmed;
 };
 

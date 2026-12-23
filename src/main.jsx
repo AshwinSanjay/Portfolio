@@ -8,7 +8,7 @@ import { MotionProvider } from './context/MotionContext';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <MotionProvider>
         <PortfolioProvider>
           <App />
